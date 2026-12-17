@@ -1,6 +1,18 @@
 # CampusSwap Product Analytics
 
-> Project portfolio · [Mohan V S](https://github.com/Mohan404040) · AI & Robotics, Dayananda Sagar University
+<div align="center">
+
+<a href="https://github.com/Mohan404040"><img src="https://github.com/Mohan404040.png?size=110" width="92" alt="Mohan V S GitHub profile avatar" /></a>
+
+**Mohan V S** · AI & Robotics · Dayananda Sagar University
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=19&duration=3400&pause=1000&color=2F81F7&center=true&vCenter=true&width=730&lines=CampusSwap;Marketplace%20Analytics%20and%20A%2FB%20Testing)](https://git.io/typing-svg)
+
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+
+</div>
+
+---
 
 [![CI](https://github.com/Mohan404040/campusswap-product-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/Mohan404040/campusswap-product-analytics/actions)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green)
@@ -8,6 +20,8 @@
 **Funnel, cohort-retention and A/B-testing analysis of CampusSwap**, a zero-commission resale marketplace for verified students of Dayananda Sagar University (DSU, DSATM, DSI). The project finds *where* students drop off, tests *a fix* and recommends *what to ship*, using GA4, Mixpanel, Amplitude, PostHog and a reproducible Python toolkit.
 
 > Course project (Product Analytics, 23OE0022) by Team 04. Apps built with Lovable: [Assignment 2 baseline](https://dsu-campus-swap.lovable.app/) and [Assignment 3 improved app](https://ds-campus-swap.lovable.app/). Admin pages require authorized login.
+
+[![Live Demo](https://img.shields.io/badge/Live-CampusSwap-0A66C2)](https://ds-campus-swap.lovable.app/) [![Python](https://img.shields.io/badge/Python-Analytics-3776AB?logo=python&logoColor=white)](scripts/) [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 ## Live application
 
@@ -101,6 +115,6 @@ campusswap-product-analytics/
 [Methodology](docs/methodology.md) | [A/B testing guide](docs/ab_testing_guide.md) | [Data dictionary](docs/data_dictionary.md) | [Case study](docs/product_case_study.md) | [Interview prep](docs/interview_prep.md) | [Resume bullets](docs/resume_bullets.md)
 
 ## Team and license
-**[Mohan V S](https://github.com/Mohan404040)** — project team member, AI & Robotics, Dayananda Sagar University.
+**[Mohan V S](https://github.com/Mohan404040)** — project team member, AI & Robotics, Dayananda Sagar University. This is collaborative Team 04 coursework.
 
 Collaborative coursework by Team 04, School of Engineering, Dayananda Sagar University. Released under the [MIT License](LICENSE).
