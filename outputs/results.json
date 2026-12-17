@@ -1,0 +1,197 @@
+{
+  "dataset": {
+    "events": 887,
+    "users": 172,
+    "event_types": 8,
+    "first_event": "2026-09-28 10:33:55.462522+05:30",
+    "last_event": "2026-11-04 18:20:07.323637+05:30",
+    "platform_users": {
+      "desktop_web": 68,
+      "mobile_web": 104
+    }
+  },
+  "funnel_a2": [
+    {
+      "step": "Home visit",
+      "event": "home_page_viewed",
+      "users": 172,
+      "step_cr_pct": 100.0,
+      "drop_off_pct": 0.0,
+      "users_lost": 0,
+      "overall_cr_pct": 100.0
+    },
+    {
+      "step": "Login page",
+      "event": "login_page_viewed",
+      "users": 121,
+      "step_cr_pct": 70.3,
+      "drop_off_pct": 29.7,
+      "users_lost": 51,
+      "overall_cr_pct": 70.3
+    },
+    {
+      "step": "DSU verified",
+      "event": "dsu_email_verified",
+      "users": 120,
+      "step_cr_pct": 99.2,
+      "drop_off_pct": 0.8,
+      "users_lost": 1,
+      "overall_cr_pct": 69.8
+    },
+    {
+      "step": "Browsed listings",
+      "event": "listings_browsed",
+      "users": 92,
+      "step_cr_pct": 76.7,
+      "drop_off_pct": 23.3,
+      "users_lost": 28,
+      "overall_cr_pct": 53.5
+    },
+    {
+      "step": "Item listed",
+      "event": "item_listed",
+      "users": 60,
+      "step_cr_pct": 65.2,
+      "drop_off_pct": 34.8,
+      "users_lost": 32,
+      "overall_cr_pct": 34.9
+    },
+    {
+      "step": "Seller contacted",
+      "event": "seller_contacted",
+      "users": 42,
+      "step_cr_pct": 70.0,
+      "drop_off_pct": 30.0,
+      "users_lost": 18,
+      "overall_cr_pct": 24.4
+    },
+    {
+      "step": "Item sold",
+      "event": "item_sold",
+      "users": 12,
+      "step_cr_pct": 28.6,
+      "drop_off_pct": 71.4,
+      "users_lost": 30,
+      "overall_cr_pct": 7.0
+    }
+  ],
+  "funnel_a3": [
+    {
+      "step": "Home visit",
+      "users": 30,
+      "step_cr_pct": 100.0,
+      "drop_off_pct": 0.0,
+      "overall_cr_pct": 100.0
+    },
+    {
+      "step": "Login page",
+      "users": 23,
+      "step_cr_pct": 76.7,
+      "drop_off_pct": 23.3,
+      "overall_cr_pct": 76.7
+    },
+    {
+      "step": "DSU verified",
+      "users": 22,
+      "step_cr_pct": 95.7,
+      "drop_off_pct": 4.3,
+      "overall_cr_pct": 73.3
+    },
+    {
+      "step": "Browsed listings",
+      "users": 20,
+      "step_cr_pct": 90.9,
+      "drop_off_pct": 9.1,
+      "overall_cr_pct": 66.7
+    },
+    {
+      "step": "Item listed / saved",
+      "users": 15,
+      "step_cr_pct": 75.0,
+      "drop_off_pct": 25.0,
+      "overall_cr_pct": 50.0
+    },
+    {
+      "step": "Seller contacted",
+      "users": 12,
+      "step_cr_pct": 80.0,
+      "drop_off_pct": 20.0,
+      "overall_cr_pct": 40.0
+    },
+    {
+      "step": "Item sold",
+      "users": 7,
+      "step_cr_pct": 58.3,
+      "drop_off_pct": 41.7,
+      "overall_cr_pct": 23.3
+    }
+  ],
+  "largest_drop": {
+    "step": "Item sold",
+    "drop_off_pct": 71.4,
+    "users_lost": 30
+  },
+  "avg_retention_csv": {
+    "week0": 100.0,
+    "week1": 63.8,
+    "week2": 50.0,
+    "week3": 37.5,
+    "week4": 30.0
+  },
+  "contact_to_sale_by_platform": {
+    "desktop_web": {
+      "contacted": 13,
+      "sold": 1,
+      "contact_to_sale_pct": 7.7
+    },
+    "mobile_web": {
+      "contacted": 29,
+      "sold": 11,
+      "contact_to_sale_pct": 37.9
+    }
+  },
+  "sales": {
+    "items_sold": 12,
+    "gmv_inr": 5980.0,
+    "avg_sale_inr": 498.3333333333333,
+    "median_sale_inr": 325.0,
+    "listings": 60,
+    "listing_fee_inr": 540.0
+  },
+  "ab_test": {
+    "control": {
+      "x": 12,
+      "n": 42,
+      "rate": 0.2857142857142857,
+      "wilson_ci": [
+        0.17167024626049074,
+        0.4356720926819536
+      ]
+    },
+    "treatment": {
+      "x": 7,
+      "n": 12,
+      "rate": 0.5833333333333334,
+      "wilson_ci": [
+        0.31951131254954973,
+        0.8067396863412435
+      ]
+    },
+    "abs_lift_pts": 29.761904761904766,
+    "rel_lift_pct": 104.1666666666667,
+    "z": 1.9039785356542258,
+    "p_two_sided": 0.05691297969200315,
+    "p_one_sided": 0.028456489846001576,
+    "fisher_p": 0.08670102638650282,
+    "odds_ratio": 3.5,
+    "newcombe_ci_pts": [
+      -0.5843310048244399,
+      54.84505478323059
+    ],
+    "n_required_per_group": 39.62114489899418,
+    "n_required_conservative": 131.32407283312622,
+    "power_current": 0.47804960340963,
+    "srm_p_value": 5.209447200793526e-05
+  },
+  "verdict": "MODIFY / EXTEND TEST"
+}

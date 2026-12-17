@@ -1,0 +1,8 @@
+step,event,users,step_cr_pct,drop_off_pct,users_lost,overall_cr_pct
+Home visit,home_page_viewed,172,100.0,0.0,0,100.0
+Login page,login_page_viewed,121,70.3,29.7,51,70.3
+DSU verified,dsu_email_verified,120,99.2,0.8,1,69.8
+Browsed listings,listings_browsed,92,76.7,23.3,28,53.5
+Item listed,item_listed,60,65.2,34.8,32,34.9
+Seller contacted,seller_contacted,42,70.0,30.0,18,24.4
+Item sold,item_sold,12,28.6,71.4,30,7.0

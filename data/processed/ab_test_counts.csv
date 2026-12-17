@@ -1,0 +1,3 @@
+group,variant,inquiries,sales,source
+A,Control (Assignment 2 baseline: mailto contact),42,12,Real A2 event export
+B,Treatment (Wishlist + Shortlist Cart + Multi-campus),12,7,A3 admin dashboard (seeded experiment data)

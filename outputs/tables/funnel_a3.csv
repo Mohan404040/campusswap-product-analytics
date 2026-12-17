@@ -1,0 +1,8 @@
+step,users,step_cr_pct,drop_off_pct,overall_cr_pct
+Home visit,30,100.0,0.0,100.0
+Login page,23,76.7,23.3,76.7
+DSU verified,22,95.7,4.3,73.3
+Browsed listings,20,90.9,9.1,66.7
+Item listed / saved,15,75.0,25.0,50.0
+Seller contacted,12,80.0,20.0,40.0
+Item sold,7,58.3,41.7,23.3

@@ -1,0 +1,9 @@
+metric,a2_baseline,a3_improved,combined
+verified_students,120,22,142
+approved_listings,60,15,75
+listing_fee_inr,540,135,675
+items_sold,12,7,19
+gmv_inr,5980,5850,11830
+sell_through_pct,20.0,46.7,25.3
+week1_retention_pct,63.4,77.3,
+days_to_sell,8.2,3.4,
