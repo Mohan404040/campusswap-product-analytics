@@ -1,11 +1,21 @@
 # CampusSwap Product Analytics
 
-[![CI](https://github.com/<your-username>/campusswap-product-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/campusswap-product-analytics/actions)
+> Project portfolio · [Mohan V S](https://github.com/Mohan404040) · AI & Robotics, Dayananda Sagar University
+
+[![CI](https://github.com/Mohan404040/campusswap-product-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/Mohan404040/campusswap-product-analytics/actions)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
 **Funnel, cohort-retention and A/B-testing analysis of CampusSwap**, a zero-commission resale marketplace for verified students of Dayananda Sagar University (DSU, DSATM, DSI). The project finds *where* students drop off, tests *a fix* and recommends *what to ship*, using GA4, Mixpanel, Amplitude, PostHog and a reproducible Python toolkit.
 
-> Course project (Product Analytics, 23OE0022) by Team 04. Apps built with Lovable: Assignment 2 baseline `https://dsu-campus-swap.lovable.app`, Assignment 3 improved app `https://ds-campus-swap.lovable.app` (admin pages need a login; check the links before publishing).
+> Course project (Product Analytics, 23OE0022) by Team 04. Apps built with Lovable: [Assignment 2 baseline](https://dsu-campus-swap.lovable.app/) and [Assignment 3 improved app](https://ds-campus-swap.lovable.app/). Admin pages require authorized login.
+
+## Live application
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-CampusSwap-blue)](https://ds-campus-swap.lovable.app/)
+
+**[Open CampusSwap — Live App](https://ds-campus-swap.lovable.app/)**
+
+CampusSwap is a student marketplace built with Lovable, React, TypeScript and Supabase. It supports verified student access, product listings, browsing, seller contact, wishlist and shortlist cart. This repository contains the accompanying product analytics implementation, rather than the full deployed application's source code.
 
 ## TL;DR
 
@@ -50,7 +60,7 @@
 
 ## Quick start
 ```bash
-git clone https://github.com/<your-username>/campusswap-product-analytics.git
+git clone https://github.com/Mohan404040/campusswap-product-analytics.git
 cd campusswap-product-analytics
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
@@ -91,4 +101,6 @@ campusswap-product-analytics/
 [Methodology](docs/methodology.md) | [A/B testing guide](docs/ab_testing_guide.md) | [Data dictionary](docs/data_dictionary.md) | [Case study](docs/product_case_study.md) | [Interview prep](docs/interview_prep.md) | [Resume bullets](docs/resume_bullets.md)
 
 ## Team and license
-Team 04, School of Engineering, Dayananda Sagar University (add your names and links here). Released under the [MIT License](LICENSE).
+**[Mohan V S](https://github.com/Mohan404040)** — project team member, AI & Robotics, Dayananda Sagar University.
+
+Collaborative coursework by Team 04, School of Engineering, Dayananda Sagar University. Released under the [MIT License](LICENSE).
